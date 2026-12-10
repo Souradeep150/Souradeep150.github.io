@@ -418,16 +418,18 @@
        Portrait crop, Collaborations
        ============================================ */
 
-    /* Round portrait. The image is taller than it is wide, so it is inset
-       slightly and shifted up to keep the whole head inside the circle. */
+    /* Square portrait. The image is taller than it is wide, so it fills
+       the square and is anchored to the top to keep the whole head in view. */
     .hero-photo {
-      border-radius: 50%;
+      border-radius: 0;
     }
 
     .hero-photo img {
-      width: 93%;
-      height: auto;
-      margin: -10.9% 0 0 3.5%;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      object-fit: cover;
+      object-position: center top;
     }
 
     /* Keep the name on one line on phones */
@@ -504,7 +506,7 @@
     <h2 class="section-title">News</h2>
     <div class="news-box">
       <ul class="news-list">
-        <li><span class="news-date">October, 2026</span> - <strong>VOLT</strong> accepted at the GenAI4Health Workshop, <strong>NeurIPS 2026</strong>.</li>
+        <li><span class="news-date">October, 2026</span> - <strong>VOLT</strong> accepted at the GenAI4Health Workshop, <strong>NeurIPS 2026</strong> (A*).</li>
         <li><span class="news-date">July, 2026</span> - Received the <strong>ASU Graduate Student Government (GSG) Travel Grant</strong> of $950 for ACL 2026 and CVPR 2026.</li>
         <li><span class="news-date">May, 2026</span> - Received the <strong>University Graduate Fellowship (UGF)</strong> of $1,800 for Summer 2026.</li>
         <li><span class="news-date">May, 2026</span> - <strong>Reading Between the Lines</strong> accepted at the 7th Embodied AI Workshop, <strong>CVPR 2026</strong> (A*).</li>
